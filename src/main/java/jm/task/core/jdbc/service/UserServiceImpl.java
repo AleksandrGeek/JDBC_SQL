@@ -4,7 +4,6 @@ import jm.task.core.jdbc.dao.UserDao;
 import jm.task.core.jdbc.dao.UserDaoJDBCImpl;
 import jm.task.core.jdbc.model.User;
 
-import java.sql.SQLOutput;
 import java.util.List;
 
 public class UserServiceImpl implements UserService {
