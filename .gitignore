@@ -1,0 +1,12 @@
+# Maven
+target/
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
