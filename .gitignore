@@ -8,5 +8,5 @@ mvnw.cmd
 .idea/
 *.iml
 
-# OS
+# System files
 .DS_Store
